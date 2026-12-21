@@ -5,6 +5,7 @@ __pycache__/
 
 # Secrets & Config
 .env
+.vscode/
 
 # Tests & Linters
 .pytest_cache/
