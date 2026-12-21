@@ -8,15 +8,15 @@
     <table class="min-w-full divide-y divide-slate-200 text-sm" data-test="url">
       <tbody class="divide-y divide-slate-200">
         <tr>
-          <td class="px-6 py-3 font-medium text-slate-500 w-48">ID</td>
+          <th class="px-6 py-3 font-medium text-slate-500 w-48">ID</th>
           <td class="px-6 py-3 text-slate-900">{{ url.id }}</td>
         </tr>
         <tr>
-          <td class="px-6 py-3 font-medium text-slate-500">Имя</td>
+          <th class="px-6 py-3 font-medium text-slate-500">Имя</th>
           <td class="px-6 py-3 text-slate-900">{{ url.name }}</td>
         </tr>
         <tr>
-          <td class="px-6 py-3 font-medium text-slate-500">Дата создания</td>
+          <th class="px-6 py-3 font-medium text-slate-500">Дата создания</th>
           <td class="px-6 py-3 text-slate-900">{{ url.created_at.strftime('%Y-%m-%d') if url.created_at else '' }}</td>
         </tr>
       </tbody>

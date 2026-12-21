@@ -6,7 +6,9 @@
   <p class="text-slate-600 mb-8">Введите адрес веб-страницы для анализа заголовков, описания и доступности.</p>
 
   <form action="/urls" method="post" class="flex flex-col sm:flex-row gap-3">
+    <label for="url-input" class="hidden">URL сайта</label>
     <input 
+      id="url-input"
       type="text" 
       name="url" 
       placeholder="https://www.example.com" 
