@@ -9,6 +9,11 @@
 Учебный проект Хекслета: https://ru.hexlet.io/programs/python
 Как это должно работать: https://files.hexlet.app/a/vfyo3a
 
+### Демо
+[Анализатор страниц](https://python-project-83-production-bf1f.up.railway.app)
+
+*Примечание: приложение и база данных размещены на бесплатном тарифе Railway, поэтому после простоя первый запрос может занять несколько секунд.*
+
 ## Стек
 
 - Python, Flask, Jinja2
@@ -16,8 +21,6 @@
 - Gunicorn, `uv`, `Makefile`
 
 ## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
 ```bash
 git clone https://github.com/violalala123/python-project-83.git
@@ -31,7 +34,6 @@ cd python-project-83
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 - Запуск сервера в режиме разработки: `make dev`
 - Запуск в production-режиме: `make start`
 - Проверка линтером: `make lint`
